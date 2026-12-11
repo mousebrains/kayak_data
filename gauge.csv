@@ -237,3 +237,18 @@ id,name,bank_full,flood_stage,location,latitude,longitude,station_id,cbtt_id,geo
 238,Rickreall_SYamhill_calc,,,Near Dallas (estimated),44.915117,-123.385104,,,,,,,14190700,,460.0,27.4,170900070103,0,Rickreall,Rickreall nr Dallas (calc),rickreall|9|009540|000027,OR
 239,30C070,,,Wahkiacus,45.842721,-121.05867,,,,,,,14112500,,570.0,280.0,170701060307,0,Little Klickitat,Little Klickitat at Wahkiacus,klickitat|0little|009430|000280,WA
 240,ECDO3,,,Drain,43.641509,-123.298419,,,,,ECDO3,,,,305.96,104.0,171003030307,0,Elk Creek,Elk Creek near Drain,elk creek|9|009694|000104,OR
+241,SCSO3,,,Silverton,45.00924,-122.788678,,,,,SCSO3,,,,218.5,47.9,170900090104,0,Silver Creek,Silver Creek at Silverton,silver creek|9|009782|000048,OR
+242,SGCO3,,,Government Camp,45.265388,-121.717776,,,,,SGCO3,,,,3445.53,8.0,170800010302,0,Salmon (Sandy),Salmon (Sandy) near Government Camp,salmon (sandy)|9|006554|000008,OR
+243,ABQO3,,,Silverton,44.97935,-122.65002,,,,,ABQO3,,,,631.0,44.9,170900090106,0,Abiqua Creek,Abiqua Creek near Silverton,abiqua creek|9|009369|000045,OR
+244,YRYO3,,,Yachats,44.29302,-124.01088,,,,,YRYO3,,,,74.0,,171002050602,0,Yachats,Yachats near Yachats,yachats|9|009926|999999,OR
+245,YRCO3,,,Chitwood,44.657896,-123.838723,,,,,YRCO3,,,,28.43,71.0,171002040104,0,Yaquina,Yaquina near Chitwood,yaquina|9|009972|000071,OR
+246,SFSO3,,,Seaside,45.892887,-123.83319,,,,,SFSO3,,,,280.0,7.99,171002010102,0,South Fork Necanicum,South Fork Necanicum above Seaside,necanicum|0south|009720|000008,OR
+247,COQO3,,,Coquille,43.157942,-124.181794,14327055,,,,COQO3,,14327055,,10.0,926.0,171003050502,0,Coquille,Coquille at Coquille,coquille|9|009990|000926,OR
+248,MYNO3,,,Myrtle Point,43.068178,-124.107844,14327000,,,,MYNO3,,14327000,,50.0,283.0,171003050404,0,North Fork Coquille,North Fork Coquille near Myrtle Point,coquille|0north|009950|000283,OR
+249,MYPO3,,,Myrtle Point,43.065665,-124.147048,14326510,,,,MYPO3,,14326510,,15.0,593.0,171003050209,0,South Fork Coquille,South Fork Coquille at Myrtle Point,coquille|0south|009985|000593,OR
+250,WAWO3,,,Willamina,45.14289,-123.49428,,,,,WAWO3,,,,315.0,64.7,170900080103,0,Willamina Creek,Willamina Creek near Willamina,willamina creek|9|009685|000065,OR
+251,NYFO3,,,Fairdale,45.365112,-123.378999,,,,,NYFO3,,,,560.0,9.03,170900080602,0,North Yamhill,North Yamhill near Fairdale,yamhill|0north|009440|000009,OR
+252,MUSO3,,,Belknap Springs,44.286389,-122.036806,14158740,,,,MUSO3,,14158740,,2100.5,160.0,170900040204,0,McKenzie,McKenzie near Belknap Springs,mckenzie|9|007900|000160,OR
+253,JHNO3,,,John Day,44.418489,-118.906342,14038530,,,,JHNO3,,14038530,,3130.56,386.0,170702010608,0,John Day,John Day near John Day,john day|9|006869|000386,OR
+254,SFJO3,,,Dayville,44.423056,-119.540556,,,,,SFJO3,,,,2420.0,590.0,170702010405,0,South Fork John Day,South Fork John Day near Dayville,john day|0south|007580|000590,OR
+255,CRAO3,,,Crane Prairie,43.75345,-121.78364,,,,,CRAO3,,,,4419.78,254.0,170703010207,0,Deschutes,Deschutes below Crane Prairie,deschutes|9|005580|000254,OR
