@@ -137,3 +137,10 @@ id,url,parser,hours,is_active
 153,https://api.water.noaa.gov/nwps/v1/gauges/JHNO3/stageflow/observed,nwps,,1
 154,https://api.water.noaa.gov/nwps/v1/gauges/SFJO3/stageflow/observed,nwps,,1
 155,https://api.water.noaa.gov/nwps/v1/gauges/CRAO3/stageflow/observed,nwps,,1
+156,https://api.water.noaa.gov/nwps/v1/gauges/DCWO3/stageflow/observed,nwps,,1
+157,https://api.water.noaa.gov/nwps/v1/gauges/CWMO3/stageflow/observed,nwps,,1
+158,https://api.water.noaa.gov/nwps/v1/gauges/PDTO3/stageflow/observed,nwps,,1
+159,https://api.water.noaa.gov/nwps/v1/gauges/SUMO3/stageflow/observed,nwps,,1
+160,https://api.water.noaa.gov/nwps/v1/gauges/SSFO3/stageflow/observed,nwps,,1
+161,https://api.water.noaa.gov/nwps/v1/gauges/EGLO3/stageflow/observed,nwps,,1
+162,https://api.water.noaa.gov/nwps/v1/gauges/MRGO3/stageflow/observed,nwps,,1

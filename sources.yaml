@@ -554,6 +554,34 @@ fetch_urls:
   url: https://api.water.noaa.gov/nwps/v1/gauges/CRAO3/stageflow/observed
   parser: nwps
   enabled: true
+- id: 156
+  url: https://api.water.noaa.gov/nwps/v1/gauges/DCWO3/stageflow/observed
+  parser: nwps
+  enabled: true
+- id: 157
+  url: https://api.water.noaa.gov/nwps/v1/gauges/CWMO3/stageflow/observed
+  parser: nwps
+  enabled: true
+- id: 158
+  url: https://api.water.noaa.gov/nwps/v1/gauges/PDTO3/stageflow/observed
+  parser: nwps
+  enabled: true
+- id: 159
+  url: https://api.water.noaa.gov/nwps/v1/gauges/SUMO3/stageflow/observed
+  parser: nwps
+  enabled: true
+- id: 160
+  url: https://api.water.noaa.gov/nwps/v1/gauges/SSFO3/stageflow/observed
+  parser: nwps
+  enabled: true
+- id: 161
+  url: https://api.water.noaa.gov/nwps/v1/gauges/EGLO3/stageflow/observed
+  parser: nwps
+  enabled: true
+- id: 162
+  url: https://api.water.noaa.gov/nwps/v1/gauges/MRGO3/stageflow/observed
+  parser: nwps
+  enabled: true
 sources:
 - id: 1
   name: BCLO3
@@ -2186,3 +2214,54 @@ sources:
   name: '14038530'
   agency: USGS
   gauge_id: 253
+- id: 391
+  name: DCWO3
+  agency: NWS
+  gauge_id: 256
+  fetch_url_id: 156
+- id: 392
+  name: CWMO3
+  agency: NWS
+  gauge_id: 257
+  fetch_url_id: 157
+- id: 393
+  name: PDTO3
+  agency: NWS
+  gauge_id: 258
+  fetch_url_id: 158
+- id: 394
+  name: SUMO3
+  agency: NWS
+  gauge_id: 259
+  fetch_url_id: 159
+- id: 395
+  name: SSFO3
+  agency: NWS
+  gauge_id: 260
+  fetch_url_id: 160
+- id: 396
+  name: EGLO3
+  agency: NWS
+  gauge_id: 261
+  fetch_url_id: 161
+- id: 397
+  name: MRGO3
+  agency: NWS
+  gauge_id: 262
+  fetch_url_id: 162
+- id: 398
+  name: '14312330'
+  agency: USGS
+  gauge_id: 259
+- id: 399
+  name: '14187200'
+  agency: USGS
+  gauge_id: 260
+- id: 400
+  name: '14339000'
+  agency: USGS
+  gauge_id: 261
+- id: 401
+  name: '14165500'
+  agency: USGS
+  gauge_id: 262
