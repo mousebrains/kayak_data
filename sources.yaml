@@ -490,6 +490,10 @@ fetch_urls:
   url: https://apps.ecology.wa.gov/ContinuousFlowAndWQ/StationData/Prod/30C070/30C070_WTM_FM.TXT
   parser: wa.gov
   enabled: true
+- id: 140
+  url: https://api.water.noaa.gov/nwps/v1/gauges/ECDO3/stageflow/observed
+  parser: nwps
+  enabled: true
 sources:
 - id: 1
   name: BCLO3
@@ -2022,3 +2026,8 @@ sources:
   gauge_id: 239
   timezone: Etc/GMT+8
   fetch_url_id: 139
+- id: 370
+  name: ECDO3
+  agency: NWS
+  gauge_id: 240
+  fetch_url_id: 140

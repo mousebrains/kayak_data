@@ -236,3 +236,4 @@ id,name,bank_full,flood_stage,location,latitude,longitude,station_id,cbtt_id,geo
 237,LAPO3,,,La Pine,43.689167,-121.501667,,,,,LAPO3,,,,,,170703020704,0,Little Deschutes,Little Deschutes at La Pine,deschutes|0little|999999|999999,OR
 238,Rickreall_SYamhill_calc,,,Near Dallas (estimated),44.915117,-123.385104,,,,,,,14190700,,460.0,27.4,170900070103,0,Rickreall,Rickreall nr Dallas (calc),rickreall|9|009540|000027,OR
 239,30C070,,,Wahkiacus,45.842721,-121.05867,,,,,,,14112500,,570.0,280.0,170701060307,0,Little Klickitat,Little Klickitat at Wahkiacus,klickitat|0little|009430|000280,WA
+240,ECDO3,,,Drain,43.641509,-123.298419,,,,,ECDO3,,,,305.96,104.0,171003030307,0,Elk Creek,Elk Creek near Drain,elk creek|9|009694|000104,OR
