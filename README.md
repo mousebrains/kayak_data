@@ -22,6 +22,11 @@ branch-protected).
   `calc_expression.provenance_slug` and rendered to `/static/regression/` at build.
   See [`regression/README.md`](regression/README.md). The engine sanitizes them
   (markdown via `nh3`, SVG via a strict allowlist) at validate + build time.
+- **`analysis/`** — the working analyses behind metadata decisions that aren't
+  published regressions, one folder each with a `RECORD.md` (method, results,
+  and how to reproduce). The engine never reads this folder. Example:
+  `LakeCreek2Siuslaw/`, the Siuslaw → Lake Creek at Swisshome flow-range
+  conversion applied in #95.
 
 Schema (table shape) lives in the **code** repo (`data/db/migrations/`), not here.
 
