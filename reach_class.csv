@@ -124,7 +124,7 @@ id,reach_id,name,low,low_data_type,high,high_data_type
 123,176,III-IV,500.0,flow,4000.0,flow
 124,177,III-V(V+),250.0,flow,500.0,flow
 125,178,III-IV,1000.0,flow,10000.0,flow
-126,179,V,1200.0,flow,3600.0,flow
+126,179,V,350.0,flow,500.0,flow
 127,180,III-IV(V),750.0,flow,10000.0,flow
 128,181,III-IV,750.0,flow,3000.0,flow
 129,182,II,1000.0,flow,3000.0,flow

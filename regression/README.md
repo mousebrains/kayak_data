@@ -39,6 +39,11 @@ each report for the full fit, diagnostics, and the deployed `calc_expression`.
   — Rickreall Cr nr Dallas (retired USGS 14190700) ← S Yamhill nr Willamina 14192500
   (linear, r²=0.936; live predictor is NWS-rated WLAO3 flow). Luckiamute nr Suver
   (AW's reference gauge) rejected: r²=0.771 and lags Rickreall ~1 day.
+- [`canyon_from_cascadia.md`](canyon_from_cascadia.md)
+  — Canyon Creek below Black Cr (reach 179; no flow record) ← **0.25 × S Santiam below
+  Cascadia** 14185000, a drainage-area surrogate (43.5 / 174 sq mi at the calc site)
+  corroborated by Wiley Cr 14187000, which observes 0.25 × Cascadia in the runnable band.
+  Restores the legacy `CANYON_calc` factor.
 
 ### Clackamas basin (Oregon)
 
