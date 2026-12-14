@@ -2255,3 +2255,8 @@ sources:
   name: '14165500'
   agency: USGS
   gauge_id: 262
+- id: 402
+  name: Canyon_Cascadia_calc
+  agency: Calculation
+  gauge_id: 263
+  calc_expression_id: 28
