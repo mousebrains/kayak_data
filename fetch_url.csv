@@ -69,9 +69,9 @@ id,url,parser,hours,is_active
 68,https://api.water.noaa.gov/nwps/v1/gauges/BRTO3/stageflow/observed,nwps,,1
 69,https://api.water.noaa.gov/nwps/v1/gauges/WFHO3/stageflow/observed,nwps,,1
 70,"https://www.nwd-wc.usace.army.mil/dd/common/web_service/webexec/getjson?query=%5B%22GPR.Flow-Out.Inst.0.0.Best%22,%22GPR.Flow-In.Ave.15Minutes.6Hours.Best%22%5D&timezone=GMT&backward=2d&forward=0d",usace.cda,,1
-71,https://apps.ecology.wa.gov/ContinuousFlowAndWQ/StationData/Prod/29C100/29C100_STG_FM.TXT,wa.gov,,1
-72,https://apps.ecology.wa.gov/ContinuousFlowAndWQ/StationData/Prod/29C100/29C100_DSG_FM.TXT,wa.gov,,1
-73,https://apps.ecology.wa.gov/ContinuousFlowAndWQ/StationData/Prod/29C100/29C100_WTM_FM.TXT,wa.gov,,1
+71,https://apps.ecology.wa.gov/continuousflowandwq/StationDetails/ReadDataV2?StationCD=29C100&ParamArray=df0ec2ca-0627-4826-bd10-c087b8ab29e0,wa.gov,,1
+72,https://apps.ecology.wa.gov/continuousflowandwq/StationDetails/ReadDataV2?StationCD=29C100&ParamArray=62352e98-ef42-466c-91a5-b6eea8d572f2,wa.gov,,1
+73,https://apps.ecology.wa.gov/continuousflowandwq/StationDetails/ReadDataV2?StationCD=29C100&ParamArray=65cd35f4-aa48-4088-9978-f6a5b8371427,wa.gov,,1
 79,"https://www.nwd-wc.usace.army.mil/dd/common/web_service/webexec/getjson?query=%5B%22FAL.Flow-Out.Inst.0.0.Best%22,%22FAL.Flow-In.Ave.15Minutes.6Hours.Best%22%5D&timezone=GMT&backward=2d&forward=0d",usace.cda,,1
 80,https://www.nwrfc.noaa.gov/station/flowplot/textPlot.cgi?id=APLO3&pe=QI,nwrfc.textplot,,1
 81,https://api.water.noaa.gov/nwps/v1/gauges/BRBO3/stageflow/observed,nwps,,1
@@ -83,9 +83,9 @@ id,url,parser,hours,is_active
 87,https://www.nwrfc.noaa.gov/station/flowplot/textPlot.cgi?id=FALO3&pe=QI,nwrfc.textplot,,1
 99,https://api.water.noaa.gov/nwps/v1/gauges/LWWW1/stageflow/observed,nwps,,1
 100,https://api.water.noaa.gov/nwps/v1/gauges/WCNW1/stageflow/observed,nwps,,1
-101,https://apps.ecology.wa.gov/ContinuousFlowAndWQ/StationData/Prod/28B080/28B080_WTM_FM.TXT,wa.gov,,1
-102,https://apps.ecology.wa.gov/ContinuousFlowAndWQ/StationData/Prod/28B080/28B080_STG_FM.TXT,wa.gov,,1
-103,https://apps.ecology.wa.gov/ContinuousFlowAndWQ/StationData/Prod/28B080/28B080_DSG_FM.TXT,wa.gov,,1
+101,https://apps.ecology.wa.gov/continuousflowandwq/StationDetails/ReadDataV2?StationCD=28B080&ParamArray=a546f1d6-7658-49ac-a8cc-58eb396b8ee7,wa.gov,,1
+102,https://apps.ecology.wa.gov/continuousflowandwq/StationDetails/ReadDataV2?StationCD=28B080&ParamArray=dd34cddc-0456-4d6d-b60c-5dcadb5dd1e1,wa.gov,,1
+103,https://apps.ecology.wa.gov/continuousflowandwq/StationDetails/ReadDataV2?StationCD=28B080&ParamArray=76cce051-bac8-4cb7-abee-497aea233b9b,wa.gov,,1
 104,https://api.water.noaa.gov/nwps/v1/gauges/CORO3/stageflow/observed,nwps,,1
 105,https://api.water.noaa.gov/nwps/v1/gauges/SRYI1/stageflow/observed,nwps,,1
 106,https://api.water.noaa.gov/nwps/v1/gauges/MIDI1/stageflow/observed,nwps,,1
@@ -118,9 +118,8 @@ id,url,parser,hours,is_active
 134,https://www.licor.cloud/api/v2/timeseriesdata?dashboardUUID=4c98589d-ef81-4d4f-9573-bc6062d4aae0&flow=da47cdb7-c1d5-42b5-922d-b8c75f0e07b6&gauge=ed1d69c0-88a0-4e7b-9ffe-d66ebc004468&temperature=46d6fb02-c314-411e-b5d5-1986d107de3f&last=2&unit=days&interval=15&intervalUnit=minutes,licor,,1
 135,https://api.water.noaa.gov/nwps/v1/gauges/LAPO3/stageflow/observed,nwps,,1
 136,https://www.nwrfc.noaa.gov/station/flowplot/textPlot.cgi?id=LAPO3&pe=TW,nwrfc.textplot,,1
-137,https://apps.ecology.wa.gov/ContinuousFlowAndWQ/StationData/Prod/30C070/30C070_DSG_FM.TXT,wa.gov,,1
-138,https://apps.ecology.wa.gov/ContinuousFlowAndWQ/StationData/Prod/30C070/30C070_STG_FM.TXT,wa.gov,,1
-139,https://apps.ecology.wa.gov/ContinuousFlowAndWQ/StationData/Prod/30C070/30C070_WTM_FM.TXT,wa.gov,,1
+138,https://apps.ecology.wa.gov/continuousflowandwq/StationDetails/ReadDataV2?StationCD=30C070&ParamArray=38417404-0576-471c-bc96-90eb630f1b65,wa.gov,,1
+139,https://apps.ecology.wa.gov/continuousflowandwq/StationDetails/ReadDataV2?StationCD=30C070&ParamArray=7ab97297-38d5-4f37-a925-1137c3895ff0,wa.gov,,1
 140,https://api.water.noaa.gov/nwps/v1/gauges/ECDO3/stageflow/observed,nwps,,1
 141,https://api.water.noaa.gov/nwps/v1/gauges/SCSO3/stageflow/observed,nwps,,1
 142,https://api.water.noaa.gov/nwps/v1/gauges/SGCO3/stageflow/observed,nwps,,1

@@ -4,5 +4,8 @@
 # guarded by the existing high id counters; future purges record here).
 source:
   - 354  # Kalama_ItalianCreek_calc — replaced by the LI-COR source (363)
+  - 367  # 30C070_DSG_FM: Ecology's late-2026 site change dropped 30C070 discharge
+fetch_url:
+  - 137  # 30C070 DSG text file: Ecology no longer publishes 30C070 discharge
 calc_expression:
   - 21  # Kalama Italian Cr quadratic estimate — retired with source 354

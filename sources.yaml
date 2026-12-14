@@ -283,15 +283,15 @@ fetch_urls:
   parser: usace.cda
   enabled: true
 - id: 71
-  url: https://apps.ecology.wa.gov/ContinuousFlowAndWQ/StationData/Prod/29C100/29C100_STG_FM.TXT
+  url: https://apps.ecology.wa.gov/continuousflowandwq/StationDetails/ReadDataV2?StationCD=29C100&ParamArray=df0ec2ca-0627-4826-bd10-c087b8ab29e0
   parser: wa.gov
   enabled: true
 - id: 72
-  url: https://apps.ecology.wa.gov/ContinuousFlowAndWQ/StationData/Prod/29C100/29C100_DSG_FM.TXT
+  url: https://apps.ecology.wa.gov/continuousflowandwq/StationDetails/ReadDataV2?StationCD=29C100&ParamArray=62352e98-ef42-466c-91a5-b6eea8d572f2
   parser: wa.gov
   enabled: true
 - id: 73
-  url: https://apps.ecology.wa.gov/ContinuousFlowAndWQ/StationData/Prod/29C100/29C100_WTM_FM.TXT
+  url: https://apps.ecology.wa.gov/continuousflowandwq/StationDetails/ReadDataV2?StationCD=29C100&ParamArray=65cd35f4-aa48-4088-9978-f6a5b8371427
   parser: wa.gov
   enabled: true
 - id: 79
@@ -339,15 +339,15 @@ fetch_urls:
   parser: nwps
   enabled: true
 - id: 101
-  url: https://apps.ecology.wa.gov/ContinuousFlowAndWQ/StationData/Prod/28B080/28B080_WTM_FM.TXT
+  url: https://apps.ecology.wa.gov/continuousflowandwq/StationDetails/ReadDataV2?StationCD=28B080&ParamArray=a546f1d6-7658-49ac-a8cc-58eb396b8ee7
   parser: wa.gov
   enabled: true
 - id: 102
-  url: https://apps.ecology.wa.gov/ContinuousFlowAndWQ/StationData/Prod/28B080/28B080_STG_FM.TXT
+  url: https://apps.ecology.wa.gov/continuousflowandwq/StationDetails/ReadDataV2?StationCD=28B080&ParamArray=dd34cddc-0456-4d6d-b60c-5dcadb5dd1e1
   parser: wa.gov
   enabled: true
 - id: 103
-  url: https://apps.ecology.wa.gov/ContinuousFlowAndWQ/StationData/Prod/28B080/28B080_DSG_FM.TXT
+  url: https://apps.ecology.wa.gov/continuousflowandwq/StationDetails/ReadDataV2?StationCD=28B080&ParamArray=76cce051-bac8-4cb7-abee-497aea233b9b
   parser: wa.gov
   enabled: true
 - id: 104
@@ -478,16 +478,12 @@ fetch_urls:
   url: https://www.nwrfc.noaa.gov/station/flowplot/textPlot.cgi?id=LAPO3&pe=TW
   parser: nwrfc.textplot
   enabled: true
-- id: 137
-  url: https://apps.ecology.wa.gov/ContinuousFlowAndWQ/StationData/Prod/30C070/30C070_DSG_FM.TXT
-  parser: wa.gov
-  enabled: true
 - id: 138
-  url: https://apps.ecology.wa.gov/ContinuousFlowAndWQ/StationData/Prod/30C070/30C070_STG_FM.TXT
+  url: https://apps.ecology.wa.gov/continuousflowandwq/StationDetails/ReadDataV2?StationCD=30C070&ParamArray=38417404-0576-471c-bc96-90eb630f1b65
   parser: wa.gov
   enabled: true
 - id: 139
-  url: https://apps.ecology.wa.gov/ContinuousFlowAndWQ/StationData/Prod/30C070/30C070_WTM_FM.TXT
+  url: https://apps.ecology.wa.gov/continuousflowandwq/StationDetails/ReadDataV2?StationCD=30C070&ParamArray=7ab97297-38d5-4f37-a925-1137c3895ff0
   parser: wa.gov
   enabled: true
 - id: 140
@@ -2096,12 +2092,6 @@ sources:
   agency: Calculation
   gauge_id: 238
   calc_expression_id: 27
-- id: 367
-  name: 30C070_DSG_FM
-  agency: WA DOE
-  gauge_id: 239
-  timezone: Etc/GMT+8
-  fetch_url_id: 137
 - id: 368
   name: 30C070_STG_FM
   agency: WA DOE
