@@ -132,9 +132,9 @@ id,reach_id,name,low,low_data_type,high,high_data_type
 131,184,II(III),900.0,flow,3000.0,flow
 132,187,I-III,400.0,flow,1600.0,flow
 133,188,IV,300.0,flow,750.0,flow
-134,189,V,1600.0,flow,10000.0,flow
+134,189,V,,,,
 135,190,I-IV,500.0,flow,1500.0,flow
-136,192,II-IV,1600.0,flow,31000.0,flow
+136,192,II-IV,1000.0,flow,8000.0,flow
 137,193,II-III,700.0,flow,3500.0,flow
 138,194,III-IV,1400.0,flow,3000.0,flow
 139,195,IV(V),500.0,flow,3500.0,flow
@@ -397,7 +397,7 @@ id,reach_id,name,low,low_data_type,high,high_data_type
 396,337,I-II,1000.0,flow,5000.0,flow
 397,87,II(III),700.0,flow,3000.0,flow
 398,16,III-III+,500.0,flow,800.0,flow
-399,336,I+(II),600.0,flow,1200.0,flow
+399,336,I+(II),1050.0,flow,3450.0,flow
 400,60,V,3000.0,flow,,
 401,389,II+,900.0,flow,2000.0,flow
 402,390,III,500.0,flow,3000.0,flow
