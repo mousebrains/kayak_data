@@ -51,7 +51,17 @@ for dec in range(1910, 2030, 10):
     dd = [d for d in band if dec <= int(d[:4]) < dec + 10]
     if dd:
         res["decades"][f"{dec}s"] = stats(dd, f"{dec}s")
-F = res["overall"]["median"]
-res["scaled"] = {str(x): round(x * F, 1) for x in (200, 900, 4000)}
-print("scaled by F =", F, res["scaled"])
+# Adopted (Pat, 2026-12-15): each limit scaled by the factor of the band nearest it.
+NEAREST = {200: "200-250", 900: "800-1000", 4000: "3500-4000"}
+res["scaled"] = {str(x): {"band": k, "factor": res["bands"][k]["median"], "value": round(x * res["bands"][k]["median"], 1)}
+                 for x, k in NEAREST.items()}
+res["scaled_single_factor"] = {str(x): round(x * res["overall"]["median"], 1) for x in NEAREST}
+print("scaled by nearest band:", res["scaled"])
+print("-- nearest bands by era")
+res["nearest_by_era"] = {}
+for x, k in NEAREST.items():
+    lo, hi = map(int, k.split("-"))
+    for a, b in [(1911, 1959), (1960, 2009), (2010, 2026)]:
+        res["nearest_by_era"][f"{k} {a}-{b}"] = stats([d for d in band if lo <= B[d] < hi and a <= int(d[:4]) <= b], f"B {k}, {a}-{b}")
+print("scaled by the full-band median", res["overall"]["median"], ":", res["scaled_single_factor"])
 json.dump(res, open(sys.argv[2], "w"), indent=1)

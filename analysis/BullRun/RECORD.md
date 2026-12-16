@@ -4,14 +4,14 @@ Work done 2026-12-15. Request (Pat):
 
 - The river is now closed upstream of a new put-in at **45°25'39.14"N 122°13'54.63"W** (45.427539, −122.231842). Move reach 7's put-in there. The take-out is unchanged.
 - The run is below the Little Sandy confluence. Read it from a virtual gauge that sums **gauge 10** (USGS 14140000, Bull Run nr Bull Run, river only) and **gauge 100** (USGS 14141500, Little Sandy nr Bull Run). Site it just below the confluence at **45.426030, −122.207816**.
-- Scale the reach's limits up to the new gauge by one factor: (Bull Run + Little Sandy) / Bull Run over the combined record, on days with Bull Run in reach 7's range of **200–4,000 cfs**.
+- Scale the reach's limits up to the new gauge by the observed (Bull Run + Little Sandy) / Bull Run over the combined record, in reach 7's range of **200–4,000 cfs** on Bull Run. A first draft used one factor for the whole band (1.208, giving 240–4,800). Pat then chose the factor of the band **closest to each end point** (250–4,700).
 
 ## What changed in the dataset
 
 | Item | Before | After |
 |---|---|---|
 | reach 7 gauge | 10 (14140000) | **264** `BullRun_LittleSandy_calc` |
-| reach 7 range (reach_class 294, III) | 200–4,000 cfs on 14140000 | **240–4,800 cfs** on the sum |
+| reach 7 range (reach_class 294, III) | 200–4,000 cfs on 14140000 | **250–4,700 cfs** on the sum |
 | reach 7 optimal_flow | 900 | **1,100** |
 | put-in (latitude_start, longitude_start) | 45.42508, −122.216818 | 45.427539, −122.231842 |
 | length (mi) | 10.04 | 9.2 (trace 9.174) |
@@ -39,13 +39,18 @@ USGS daily mean discharge (`waterservices.usgs.gov/nwis/dv`, fetched 2026-12-15)
 | 1960–2009 | 8,866 | 1.244 | 0.053 | 1.229 |
 | 2010–2026 | 3,330 | 1.208 | 0.035 | 1.201 |
 
-**Adopted F = 1.208**, the median over the whole band, as requested. The median and the ratio of sums agree (1.208), and there is no seasonal difference.
+**The ratio depends on flow.** It falls from 1.24 at 200–400 cfs to 1.17 at 3,000–4,000, so each limit is scaled by the median of the band nearest it (Pat, 2026-12-15). Values are rounded to two significant figures:
 
-Scaled limits: 200 × 1.208 = 242 → **240**; 4,000 × 1.208 = 4,832 → **4,800**; optimal 900 × 1.208 = 1,087 → **1,100**. They are rounded to two significant figures because the spread (MAD ±0.034, about ±3%) does not support more.
+| Limit (Bull Run cfs) | Nearest band | n | Factor (MAD) | Scaled | Adopted |
+|---|---|---|---|---|---|
+| low 200 | 200–250 | 1,613 | 1.230 (0.091) | 246 | **250** |
+| optimal 900 | 800–1,000 | 2,494 | 1.205 (0.025) | 1,085 | **1,100** |
+| high 4,000 | 3,500–4,000 | 195 | 1.173 (0.020) | 4,692 | **4,700** |
+
+One factor for the whole band (1.208; the median and ratio of sums agree, with no seasonal difference) would give 242 / 1,087 / 4,832, i.e. 240–4,800. The low end is the least certain: at 200–250 cfs the spread is ±7% (MAD 0.091).
 
 **Caveats:**
-- **The ratio depends on flow.** It falls from 1.24 at 200–400 cfs to 1.17 at 3,000–4,000. With a factor measured at each limit, the range would be about 250–4,700 instead of 240–4,800. Both ends are within 2–4% of the single-factor values, inside the low end's spread (MAD 0.09 at 200–250).
-- **1960–2009 runs higher** (1.24) than both the years before (1.19) and after (1.21). This is a conjecture and has not been checked against operating records. Bull Run below the Portland water-supply dams is regulated, and storage and diversion changed in that era (a second dam in the early 1960s; minimum-flow releases under the City's Habitat Conservation Plan around 2009–10). The Little Sandy is not regulated. The adopted factor is the full-record median, and it matches the 2010–2026 median (1.208), so the choice of window does not move it.
+- **1960–2009 runs higher** (1.24) than both the years before (1.19) and after (1.21). This is a conjecture and has not been checked against operating records. Bull Run below the Portland water-supply dams is regulated, and storage and diversion changed in that era (a second dam in the early 1960s; minimum-flow releases under the City's Habitat Conservation Plan around 2009–10). The Little Sandy is not regulated. Over the whole band the full-record median matches 2010–2026 (1.208). **At the low end the era matters:** the 200–250 band runs 1.18 (1911–59, n 950), 1.43 (1960–2009, n 510) and 1.30 (2010–26, n 153). On 2010–26 alone, the limits would be 200 × 1.295 = 259 → 260 and 4,000 × 1.162 = 4,648 → 4,600 (n 35). Optimal is unchanged at 1,100. The adopted values use the combined record, as requested.
 - **The sum covers 97.6% of the area at the calc site.** NHDPlus HR drainage area is 107.12 sq mi at the Bull Run gauge (USGS 107), 23.13 at the Little Sandy gauge (USGS 23.1) and 133.46 at the calc site, so 3.2 sq mi is ungauged. At the new put-in the area is 136.34 sq mi, so 4.5% is ungauged there. If flow scales with area (not verified), the sum reads 2–5% low for the run. The limits were converted onto the same sum, so readings and limits stay consistent.
 
 ## Geometry (dev re-trace, per the engine's reach re-trace runbook)

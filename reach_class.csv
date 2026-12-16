@@ -292,7 +292,7 @@ id,reach_id,name,low,low_data_type,high,high_data_type
 291,169,III-IV,1500.0,flow,5000.0,flow
 292,213,II+(III),2000.0,flow,5000.0,flow
 293,251,V+,,,,
-294,7,III,240.0,flow,4800.0,flow
+294,7,III,250.0,flow,4700.0,flow
 295,240,IV,1500.0,flow,4000.0,flow
 296,167,II-III,700.0,flow,2000.0,flow
 297,162,III-IV,400.0,flow,6000.0,flow
