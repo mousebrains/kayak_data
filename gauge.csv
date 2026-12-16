@@ -260,3 +260,4 @@ id,name,bank_full,flood_stage,location,latitude,longitude,station_id,cbtt_id,geo
 261,EGLO3,,,Eagle Point,42.524847,-122.84282,14339000,,,,EGLO3,,14339000,,1271.99,1215.0,171003070703,0,Rogue,Rogue near Eagle Point,rogue|9|008728|001215,OR
 262,MRGO3,,,Coburg,44.113056,-123.046972,14165500,,,,MRGO3,,14165500,,386.08,1337.0,170900040706,0,McKenzie,McKenzie above Coburg,mckenzie|9|009614|001337,OR
 263,Canyon_Cascadia_calc,,,Below Black Creek (estimated),44.360373,-122.382902,,,,,,,,,1285.3,43.5,170900060207,0,Canyon Creek,Canyon Creek below Black Cr (calc),canyon creek|9|008715|000044,OR
+264,BullRun_LittleSandy_calc,,,Below Little Sandy confluence (sum),45.42603,-122.207816,,,,,,,,,427.8,133.5,170800010506,0,Bull Run,Bull Run below Little Sandy (calc),bull run|9|009572|000134,OR
