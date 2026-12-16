@@ -261,3 +261,4 @@ id,name,bank_full,flood_stage,location,latitude,longitude,station_id,cbtt_id,geo
 262,MRGO3,,,Coburg,44.113056,-123.046972,14165500,,,,MRGO3,,14165500,,386.08,1337.0,170900040706,0,McKenzie,McKenzie above Coburg,mckenzie|9|009614|001337,OR
 263,Canyon_Cascadia_calc,,,Below Black Creek (estimated),44.360373,-122.382902,,,,,,,,,1285.3,43.5,170900060207,0,Canyon Creek,Canyon Creek below Black Cr (calc),canyon creek|9|008715|000044,OR
 264,BullRun_LittleSandy_calc,,,Below Little Sandy confluence (sum),45.42603,-122.207816,,,,,,,,,427.8,133.5,170800010506,0,Bull Run,Bull Run below Little Sandy (calc),bull run|9|009572|000134,OR
+265,12117600,,,Below Landsburg Diversion,47.379546,-121.983448,12117600,,,,,,12117600,,490.0,134.0,171100120105,0,Cedar,Cedar below Landsburg Diversion,cedar|9|009510|000134,WA
