@@ -35,7 +35,7 @@ id,name,bank_full,flood_stage,location,latitude,longitude,station_id,cbtt_id,geo
 34,14209700,,,Three Lynx,45.147621,-122.153137,14209700,,,,,,14209700,,940.0,45.1,170900110403,0,Fish Creek,Fish Creek at Three Lynx,fish creek|9|009060|000045,OR
 35,Grand_Ronde_Grand_Ronde_merged,,,Perry,45.35,-118.19,,LGNO,,,LGNO3,,,,3117.2,,170601040404,0,Grande Ronde,Grande Ronde at Perry,grande ronde|9|006883|999999,OR
 36,Grande_Ronde_Troy_merge,,,Troy,45.9457,-117.451,13333000,TRYO,,,TRYO3,,13333000,14,1586.0,3275.0,170601060703,0,Grande Ronde,Grande Ronde at Troy,grande ronde|9|008414|003275,OR
-37,Hood_Tucker_merge,,,Hood River,45.6545,-121.5488,14120000,HODO,,,HODO3,,14120000,15,383.0,279.0,170701050702,0,Hood,Hood at Hood River,hood|9|009617|000279,OR
+37,Hood_Tucker_merge,,,Tucker,45.6545,-121.5488,14120000,HODO,,,HODO3,,14120000,15,383.0,279.0,170701050702,0,Hood,Hood at Tucker,hood|9|009617|000279,OR
 38,Illinois_Kerby_merge,,,Kerby,42.231779,-123.66368,14377100,KRBO,,354426,KRBO3,,14377100,16,1198.8,380.0,171003110601,0,Illinois,Illinois at Kerby,illinois|9|008801|000380,OR
 39,Imnaha_Imnaha_merge,,,Imnaha,45.562378,-116.834318,13292000,IMNO,,,IMNO3,,13292000,,1941.14,622.0,170601020501,0,Imnaha,Imnaha at Imnaha,imnaha|9|008059|000622,OR
 40,14048000,,,Mcdonald Ferry,45.587628,-120.409492,14048000,,,,,,14048000,,392.27,7580.0,170702041401,0,John Day,John Day at Mcdonald Ferry,john day|9|009608|007580,OR
