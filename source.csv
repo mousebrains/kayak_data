@@ -373,3 +373,7 @@ id,name,agency,fetch_url_id,calc_expression_id,timezone
 402,Canyon_Cascadia_calc,Calculation,,28,
 403,BullRun_LittleSandy_calc,Calculation,,29,
 404,12117600,USGS,,,
+405,PUWO3,NWS,163,,
+406,AURO3,NWS,164,,
+407,14201340,USGS,,,
+408,14202000,USGS,,,
