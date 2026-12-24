@@ -578,6 +578,14 @@ fetch_urls:
   url: https://api.water.noaa.gov/nwps/v1/gauges/MRGO3/stageflow/observed
   parser: nwps
   enabled: true
+- id: 163
+  url: https://api.water.noaa.gov/nwps/v1/gauges/PUWO3/stageflow/observed
+  parser: nwps
+  enabled: true
+- id: 164
+  url: https://api.water.noaa.gov/nwps/v1/gauges/AURO3/stageflow/observed
+  parser: nwps
+  enabled: true
 sources:
 - id: 1
   name: BCLO3
@@ -2269,3 +2277,21 @@ sources:
   name: '12117600'
   agency: USGS
   gauge_id: 265
+- id: 405
+  name: PUWO3
+  agency: NWS
+  gauge_id: 266
+  fetch_url_id: 163
+- id: 406
+  name: AURO3
+  agency: NWS
+  gauge_id: 267
+  fetch_url_id: 164
+- id: 407
+  name: '14201340'
+  agency: USGS
+  gauge_id: 266
+- id: 408
+  name: '14202000'
+  agency: USGS
+  gauge_id: 267

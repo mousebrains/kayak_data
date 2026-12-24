@@ -143,3 +143,5 @@ id,url,parser,hours,is_active
 160,https://api.water.noaa.gov/nwps/v1/gauges/SSFO3/stageflow/observed,nwps,,1
 161,https://api.water.noaa.gov/nwps/v1/gauges/EGLO3/stageflow/observed,nwps,,1
 162,https://api.water.noaa.gov/nwps/v1/gauges/MRGO3/stageflow/observed,nwps,,1
+163,https://api.water.noaa.gov/nwps/v1/gauges/PUWO3/stageflow/observed,nwps,,1
+164,https://api.water.noaa.gov/nwps/v1/gauges/AURO3/stageflow/observed,nwps,,1
