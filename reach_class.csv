@@ -87,7 +87,7 @@ id,reach_id,name,low,low_data_type,high,high_data_type
 86,124,II-IV+,950.0,flow,25000.0,flow
 87,125,IV(V),3000.0,flow,14000.0,flow
 88,126,III-IV,2000.0,flow,23000.0,flow
-89,127,II-V,700.0,flow,2500.0,flow
+89,127,II-V,70.0,flow,400.0,flow
 90,128,III-IV,700.0,flow,10000.0,flow
 91,129,IV,600.0,flow,3000.0,flow
 92,132,II-IV,3000.0,flow,30000.0,flow
