@@ -377,3 +377,4 @@ id,name,agency,fetch_url_id,calc_expression_id,timezone
 406,AURO3,NWS,164,,
 407,14201340,USGS,,,
 408,14202000,USGS,,,
+409,13167505,Idaho Power,165,,
