@@ -5,9 +5,9 @@ name: WKCC River Levels
 status: publishable
 license: CC-BY-NC-4.0
 # Full 40-hex commit of the approved engine this dataset is validated against.
-# S7 formalizes per-release pinning. Bumped to kayak_python main @c4724a2
-# (#280), the engine deployed to production on 2026-12-24 (release
-# 4c9ca972832c). Since the previous pin (#270) neither the dataset validator nor
-# generate-sources changed, so this is a hygiene bump: it keeps the pinned
-# validator at the engine that actually runs this data in production.
-engine_test_ref: "c4724a2eb7d6746c5fbf9d8e733b7529b4f17ec2"
+# S7 formalizes per-release pinning. Bumped to kayak_python main @a0fb149
+# (#282), which adds the "aquarius" parser for Idaho Power's gauges. The dataset
+# can't name that parser until the pinned engine has it. Not yet deployed when
+# pinned (2026-12-28; production ran c4724a2): deploy this engine before, or
+# together with, any fetch_url that uses "aquarius".
+engine_test_ref: "a0fb1493f03ecc7c9399b15e25d152029f7adbde"
