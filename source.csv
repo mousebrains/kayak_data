@@ -380,3 +380,5 @@ id,name,agency,fetch_url_id,calc_expression_id,timezone
 409,13167505,Idaho Power,165,,
 410,13162500,Idaho Power,166,,
 411,13163300,USGS,,,
+412,EFBI1,NWS,167,,
+413,EFJI1,NWS,168,,
