@@ -62,9 +62,26 @@ Results (as of 2026-12-13):
 - `scripts/build_rating.py OUT.json`: parses the NWRFC table → `data/rating.json`.
 - `scripts/ratio.py`: the share-of-Mapleton diagnostic. It expects USGS daily JSON in `dv/<site>.json` (from `https://waterservices.usgs.gov/nwis/dv/?format=json&sites=<site>&parameterCd=00060&statCd=00003&startDT=1967-10-01&siteStatus=all`).
 - `data/*.json`: the snapshots uploaded to the dashboard, as `{rows, meta}`; `meta` holds the script text.
-- `scripts/make_pngs.py <project_dir>`: redraws both charts from `data/*.json` → `recent_30day.png` and `extended_record.png` (matplotlib, 1800 px wide).
+- `scripts/make_pngs.py <project_dir>`: redraws all four PNGs below from `data/*.json` (matplotlib, 1800 px wide).
 - `recent_30day.png`: the 30-day chart (Lake Creek cfs against Mapleton cfs on the left and ft on the right).
 - `extended_record.png`: the extended log-log chart with fits, the feet axis from the current rating, and flood stage.
+- `extended_record_above_1500cfs.png` (added 2026-12-14; not kept in the repo, the script draws it): the same chart, drawing only days with Mapleton above 1,500 cfs (2,993 virtual + 239 observed). The fits are still the all-days fits.
+- `extended_record_11.5-12.5ft_linear.png` (added 2026-12-14; not kept in the repo, the script draws it): linear axes, only days with a Mapleton daily mean of 9,630–11,301 cfs, which is 11.5–12.5 ft on today's rating (93 virtual + 4 observed days). It shows the all-days fits, a local in-band fit of Lake Creek on Mapleton, and the in-band Lake Creek median (MAD) per record.
+
+### Siuslaw 11.5–12.5 ft in Lake Creek cfs (2026-12-14)
+
+Reproduce: `python3 -I scripts/make_pngs.py .` (the numbers are printed on `extended_record_11.5-12.5ft_linear.png`).
+
+| Days in band | n | Lake Creek median (MAD) | Range |
+|---|---|---|---|
+| Virtual 1967–89 | 93 | 4,460 (231) | 3,281–5,344 |
+| Observed 2024 on | 4 | 3,950 (175) | 3,690–4,330 |
+| Pooled | 97 | 4,447 (231) | 3,281–5,344 |
+
+- The local in-band fit (OLS of Lake Creek on Mapleton, pooled) gives 4,245 cfs at 11.5 ft and 4,648 at 12.5 ft. The days were picked by their Mapleton flow, so Lake Creek is regressed on Mapleton and not the other way round.
+- The pooled all-days power law, inverted, gives 4,472–5,289 over the band (4,874 at 12.0 ft), about 9% above the local fit. That matches the finding above: the global law reads high at high flows.
+- Only 4 observed days fall in the band, and they sit low (Lake Creek's share of Mapleton is 0.37, against 0.43 for the virtual days). That is too few days to separate rating differences from chance.
+- These are daily means. The 15-min record (Mapleton gage height since 2007, Swisshome since 2024-09) would give measured stage and many more in-band hours for 2024 on.
 
 Run scripts with `python3 -I scripts/<name>.py data/<out>.json`.
 
