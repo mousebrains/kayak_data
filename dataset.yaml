@@ -5,9 +5,10 @@ name: WKCC River Levels
 status: publishable
 license: CC-BY-NC-4.0
 # Full 40-hex commit of the approved engine this dataset is validated against.
-# S7 formalizes per-release pinning. Bumped to kayak_python main @a0fb149
-# (#282), which adds the "aquarius" parser for Idaho Power's gauges. The dataset
-# can't name that parser until the pinned engine has it. Not yet deployed when
-# pinned (2026-12-28; production ran c4724a2): deploy this engine before, or
-# together with, any fetch_url that uses "aquarius".
-engine_test_ref: "a0fb1493f03ecc7c9399b15e25d152029f7adbde"
+# S7 formalizes per-release pinning. Bumped to kayak_python main @38f8e1a
+# (#283): the "nwps" parser now reads gauges that report flow first, which the
+# East Fork Bruneau and East Fork Jarbidge need (EFBI1, EFJI1). Includes the
+# "aquarius" parser (#282). Not yet deployed when pinned (2026-12-28;
+# production ran c4724a2): deploy this engine before, or together with, any
+# fetch_url that uses "aquarius" or either of those two gauges.
+engine_test_ref: "38f8e1afd214a12dbd235996f777492083b3af8b"
