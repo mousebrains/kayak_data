@@ -107,7 +107,7 @@ id,reach_id,name,low,low_data_type,high,high_data_type
 106,154,IV-V,500.0,flow,8000.0,flow
 107,155,II-V+,,,,
 108,156,III-IV,250.0,flow,1000.0,flow
-109,157,IV-V,100.0,flow,1000.0,flow
+109,157,IV-V,165.0,flow,1000.0,flow
 110,158,III-IV,200.0,flow,1000.0,flow
 111,159,IV-V,200.0,flow,650.0,flow
 112,160,III,600.0,flow,7000.0,flow
