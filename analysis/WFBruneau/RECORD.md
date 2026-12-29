@@ -49,11 +49,13 @@ At 80 cfs or more the take-out was typically 8 cfs above Rowland. When Hot Sprin
 
 **Other flow advice.** AW's text for 535 calls 220–250 cfs at Rowland "ample". BLM's boating guide says the West Fork is runnable by kayak at "around 300 cfs and above on the Rowland USGS gauge". It gives no maximum there.
 
+Kayak Idaho (read 2026-12-28) lists "West Fork, Lower" at 900–1,500 and doesn't name the gauge. It showed 0 cfs while the Bruneau showed 65, so it isn't reading Hot Spring, and Rowland was reporting no flow that day. Taken as Rowland cfs, 900–1,500 occurs about 2 days a year and never in 47 of 60 years. Taken as Hot Spring cfs it converts to about 250–440 at Rowland, close to AW's 800–1,500 converted the same way.
+
 ## Limits
 
 - 13162050 has spot measurements only, no continuous record. Four of its spring visits were above 300 cfs; the highest was 720.
 - The minimums are judgment, between AW's converted 118 and BLM's 300.
-- AW's 800–1,500 for 4139 may also be Hot Spring cfs (it converts to about 217–443), but nothing on the page says so.
+- AW's 800–1,500 for 4139 and Kayak Idaho's 900–1,500 may both be Hot Spring cfs carried over to the Rowland gauge, but neither page says so. If they really are Rowland cfs, the 650 maximum is too low.
 - Recent USGS values are provisional.
 
 ## Reproduce
