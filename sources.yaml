@@ -586,6 +586,10 @@ fetch_urls:
   url: https://api.water.noaa.gov/nwps/v1/gauges/AURO3/stageflow/observed
   parser: nwps
   enabled: true
+- id: 165
+  url: https://idastream.idahopower.com/Export/BulkExport?DateRange=Days7&TimeZone=0&Interval=PointsAsRecorded&ExportFormat=csv&Datasets%5B0%5D.DatasetName=Flow%20HR.15%4013167505&Datasets%5B0%5D.Calculation=Instantaneous&Datasets%5B0%5D.UnitId=
+  parser: aquarius
+  enabled: true
 sources:
 - id: 1
   name: BCLO3
@@ -2295,3 +2299,8 @@ sources:
   name: '14202000'
   agency: USGS
   gauge_id: 267
+- id: 409
+  name: '13167505'
+  agency: Idaho Power
+  gauge_id: 268
+  fetch_url_id: 165

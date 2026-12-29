@@ -145,3 +145,4 @@ id,url,parser,hours,is_active
 162,https://api.water.noaa.gov/nwps/v1/gauges/MRGO3/stageflow/observed,nwps,,1
 163,https://api.water.noaa.gov/nwps/v1/gauges/PUWO3/stageflow/observed,nwps,,1
 164,https://api.water.noaa.gov/nwps/v1/gauges/AURO3/stageflow/observed,nwps,,1
+165,https://idastream.idahopower.com/Export/BulkExport?DateRange=Days7&TimeZone=0&Interval=PointsAsRecorded&ExportFormat=csv&Datasets%5B0%5D.DatasetName=Flow%20HR.15%4013167505&Datasets%5B0%5D.Calculation=Instantaneous&Datasets%5B0%5D.UnitId=,aquarius,,1
