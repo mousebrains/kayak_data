@@ -2313,3 +2313,7 @@ sources:
   agency: Idaho Power
   gauge_id: 269
   fetch_url_id: 166
+- id: 411
+  name: '13163300'
+  agency: USGS
+  gauge_id: 270
