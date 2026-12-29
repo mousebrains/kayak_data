@@ -55,7 +55,7 @@ id,reach_id,name,low,low_data_type,high,high_data_type
 54,15,III-IV+,500.0,flow,1000.0,flow
 55,19,II-III,200.0,flow,10000.0,flow
 56,21,V,200.0,flow,400.0,flow
-57,27,IV-V,900.0,flow,2000.0,flow
+57,27,IV-V,450.0,flow,2000.0,flow
 58,28,II(V),700.0,flow,6000.0,flow
 59,30,I-II,500.0,flow,50000.0,flow
 60,33,III,700.0,flow,8000.0,flow
@@ -347,7 +347,7 @@ id,reach_id,name,low,low_data_type,high,high_data_type
 346,63,II-III,400.0,flow,2000.0,flow
 347,355,II-IV+,700.0,flow,3000.0,flow
 348,357,III-IV,3000.0,flow,8000.0,flow
-349,366,III-IV,900.0,flow,2500.0,flow
+349,366,III-IV,400.0,flow,3500.0,flow
 350,367,IV,6000.0,flow,13000.0,flow
 351,368,IV-V,4700.0,flow,20500.0,flow
 352,369,IV(V),8000.0,flow,25000.0,flow
