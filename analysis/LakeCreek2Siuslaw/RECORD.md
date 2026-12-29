@@ -65,8 +65,8 @@ Results (as of 2026-12-13):
 - `scripts/make_pngs.py <project_dir>`: redraws all four PNGs below from `data/*.json` (matplotlib, 1800 px wide).
 - `recent_30day.png`: the 30-day chart (Lake Creek cfs against Mapleton cfs on the left and ft on the right).
 - `extended_record.png`: the extended log-log chart with fits, the feet axis from the current rating, and flood stage.
-- `extended_record_above_1500cfs.png` (added 2026-12-14): the same chart, drawing only days with Mapleton above 1,500 cfs (2,993 virtual + 239 observed). The fits are still the all-days fits.
-- `extended_record_11.5-12.5ft_linear.png` (added 2026-12-14): linear axes, only days with a Mapleton daily mean of 9,630–11,301 cfs, which is 11.5–12.5 ft on today's rating (93 virtual + 4 observed days). It shows the all-days fits, a local in-band fit of Lake Creek on Mapleton, and the in-band Lake Creek median (MAD) per record.
+- `extended_record_above_1500cfs.png` (added 2026-12-14; not kept in the repo, the script draws it): the same chart, drawing only days with Mapleton above 1,500 cfs (2,993 virtual + 239 observed). The fits are still the all-days fits.
+- `extended_record_11.5-12.5ft_linear.png` (added 2026-12-14; not kept in the repo, the script draws it): linear axes, only days with a Mapleton daily mean of 9,630–11,301 cfs, which is 11.5–12.5 ft on today's rating (93 virtual + 4 observed days). It shows the all-days fits, a local in-band fit of Lake Creek on Mapleton, and the in-band Lake Creek median (MAD) per record.
 
 ### Siuslaw 11.5–12.5 ft in Lake Creek cfs (2026-12-14)
 
