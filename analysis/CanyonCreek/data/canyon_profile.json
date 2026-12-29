@@ -1,0 +1,965 @@
+{
+ "rows": [
+  {
+   "nhdplusid": 55000900265552,
+   "name": "Canyon Creek",
+   "km_from_putin": 0.12,
+   "sqmi": 20.61,
+   "share_of_cascadia": 0.118,
+   "tributaries_in": [
+    {
+     "name": "(unnamed)",
+     "sqmi": 0.54
+    },
+    {
+     "name": "Canyon Creek",
+     "sqmi": 20.07
+    }
+   ]
+  },
+  {
+   "nhdplusid": 55000900023511,
+   "name": "Canyon Creek",
+   "km_from_putin": 0.16,
+   "sqmi": 20.62,
+   "share_of_cascadia": 0.119,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900092880,
+   "name": "Canyon Creek",
+   "km_from_putin": 0.21,
+   "sqmi": 35.91,
+   "share_of_cascadia": 0.206,
+   "tributaries_in": [
+    {
+     "name": "Owl Creek",
+     "sqmi": 15.29
+    }
+   ]
+  },
+  {
+   "nhdplusid": 55000900058039,
+   "name": "Canyon Creek",
+   "km_from_putin": 0.24,
+   "sqmi": 35.93,
+   "share_of_cascadia": 0.206,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900230803,
+   "name": "Canyon Creek",
+   "km_from_putin": 0.32,
+   "sqmi": 36.18,
+   "share_of_cascadia": 0.208,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900230801,
+   "name": "Canyon Creek",
+   "km_from_putin": 0.42,
+   "sqmi": 36.29,
+   "share_of_cascadia": 0.209,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900230802,
+   "name": "Canyon Creek",
+   "km_from_putin": 0.61,
+   "sqmi": 36.33,
+   "share_of_cascadia": 0.209,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900196316,
+   "name": "Canyon Creek",
+   "km_from_putin": 0.72,
+   "sqmi": 36.38,
+   "share_of_cascadia": 0.209,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900230799,
+   "name": "Canyon Creek",
+   "km_from_putin": 0.88,
+   "sqmi": 36.76,
+   "share_of_cascadia": 0.211,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900230815,
+   "name": "Canyon Creek",
+   "km_from_putin": 1.09,
+   "sqmi": 36.78,
+   "share_of_cascadia": 0.211,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900265563,
+   "name": "Canyon Creek",
+   "km_from_putin": 1.42,
+   "sqmi": 36.86,
+   "share_of_cascadia": 0.212,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900230814,
+   "name": "Canyon Creek",
+   "km_from_putin": 1.48,
+   "sqmi": 36.89,
+   "share_of_cascadia": 0.212,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900161989,
+   "name": "Canyon Creek",
+   "km_from_putin": 1.63,
+   "sqmi": 37.14,
+   "share_of_cascadia": 0.213,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900265559,
+   "name": "Canyon Creek",
+   "km_from_putin": 1.71,
+   "sqmi": 38.43,
+   "share_of_cascadia": 0.221,
+   "tributaries_in": [
+    {
+     "name": "(unnamed)",
+     "sqmi": 1.29
+    }
+   ]
+  },
+  {
+   "nhdplusid": 55000900058049,
+   "name": "Canyon Creek",
+   "km_from_putin": 1.96,
+   "sqmi": 38.46,
+   "share_of_cascadia": 0.221,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900058048,
+   "name": "Canyon Creek",
+   "km_from_putin": 2.06,
+   "sqmi": 38.49,
+   "share_of_cascadia": 0.221,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900196321,
+   "name": "Canyon Creek",
+   "km_from_putin": 2.16,
+   "sqmi": 38.53,
+   "share_of_cascadia": 0.221,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900127199,
+   "name": "Canyon Creek",
+   "km_from_putin": 2.19,
+   "sqmi": 38.56,
+   "share_of_cascadia": 0.222,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900058044,
+   "name": "Canyon Creek",
+   "km_from_putin": 2.19,
+   "sqmi": 38.59,
+   "share_of_cascadia": 0.222,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900265556,
+   "name": "Canyon Creek",
+   "km_from_putin": 2.51,
+   "sqmi": 38.62,
+   "share_of_cascadia": 0.222,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900127196,
+   "name": "Canyon Creek",
+   "km_from_putin": 2.52,
+   "sqmi": 38.64,
+   "share_of_cascadia": 0.222,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900230810,
+   "name": "Canyon Creek",
+   "km_from_putin": 2.67,
+   "sqmi": 38.82,
+   "share_of_cascadia": 0.223,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900092887,
+   "name": "Canyon Creek",
+   "km_from_putin": 2.74,
+   "sqmi": 39.42,
+   "share_of_cascadia": 0.227,
+   "tributaries_in": [
+    {
+     "name": "(unnamed)",
+     "sqmi": 0.6
+    }
+   ]
+  },
+  {
+   "nhdplusid": 55000900265555,
+   "name": "Canyon Creek",
+   "km_from_putin": 2.9,
+   "sqmi": 39.45,
+   "share_of_cascadia": 0.227,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900058042,
+   "name": "Canyon Creek",
+   "km_from_putin": 2.96,
+   "sqmi": 39.63,
+   "share_of_cascadia": 0.228,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900058041,
+   "name": "Canyon Creek",
+   "km_from_putin": 3.06,
+   "sqmi": 39.67,
+   "share_of_cascadia": 0.228,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900161985,
+   "name": "Canyon Creek",
+   "km_from_putin": 3.3,
+   "sqmi": 39.72,
+   "share_of_cascadia": 0.228,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900161983,
+   "name": "Canyon Creek",
+   "km_from_putin": 3.56,
+   "sqmi": 39.8,
+   "share_of_cascadia": 0.229,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900230808,
+   "name": "Canyon Creek",
+   "km_from_putin": 3.61,
+   "sqmi": 40.09,
+   "share_of_cascadia": 0.23,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900230807,
+   "name": "Canyon Creek",
+   "km_from_putin": 3.76,
+   "sqmi": 40.11,
+   "share_of_cascadia": 0.23,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900127194,
+   "name": "Canyon Creek",
+   "km_from_putin": 3.81,
+   "sqmi": 40.13,
+   "share_of_cascadia": 0.231,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900022819,
+   "name": "Canyon Creek",
+   "km_from_putin": 3.9,
+   "sqmi": 40.15,
+   "share_of_cascadia": 0.231,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900161268,
+   "name": "Canyon Creek",
+   "km_from_putin": 3.95,
+   "sqmi": 40.2,
+   "share_of_cascadia": 0.231,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900230098,
+   "name": "Canyon Creek",
+   "km_from_putin": 4.14,
+   "sqmi": 40.26,
+   "share_of_cascadia": 0.231,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900161278,
+   "name": "Canyon Creek",
+   "km_from_putin": 4.26,
+   "sqmi": 43.48,
+   "share_of_cascadia": 0.25,
+   "tributaries_in": [
+    {
+     "name": "Black Creek",
+     "sqmi": 3.19
+    }
+   ]
+  },
+  {
+   "nhdplusid": 55000900057386,
+   "name": "Canyon Creek",
+   "km_from_putin": 4.32,
+   "sqmi": 43.51,
+   "share_of_cascadia": 0.25,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900057385,
+   "name": "Canyon Creek",
+   "km_from_putin": 4.43,
+   "sqmi": 43.52,
+   "share_of_cascadia": 0.25,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900022832,
+   "name": "Canyon Creek",
+   "km_from_putin": 4.58,
+   "sqmi": 43.65,
+   "share_of_cascadia": 0.251,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900022833,
+   "name": "Canyon Creek",
+   "km_from_putin": 4.63,
+   "sqmi": 43.67,
+   "share_of_cascadia": 0.251,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900195619,
+   "name": "Canyon Creek",
+   "km_from_putin": 4.79,
+   "sqmi": 43.71,
+   "share_of_cascadia": 0.251,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900195615,
+   "name": "Canyon Creek",
+   "km_from_putin": 4.88,
+   "sqmi": 43.72,
+   "share_of_cascadia": 0.251,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900126482,
+   "name": "Canyon Creek",
+   "km_from_putin": 4.94,
+   "sqmi": 43.74,
+   "share_of_cascadia": 0.251,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900057382,
+   "name": "Canyon Creek",
+   "km_from_putin": 4.99,
+   "sqmi": 43.81,
+   "share_of_cascadia": 0.252,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900126481,
+   "name": "Canyon Creek",
+   "km_from_putin": 5.07,
+   "sqmi": 43.82,
+   "share_of_cascadia": 0.252,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900230102,
+   "name": "Canyon Creek",
+   "km_from_putin": 5.24,
+   "sqmi": 43.95,
+   "share_of_cascadia": 0.253,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900057378,
+   "name": "Canyon Creek",
+   "km_from_putin": 5.34,
+   "sqmi": 43.99,
+   "share_of_cascadia": 0.253,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900230101,
+   "name": "Canyon Creek",
+   "km_from_putin": 5.43,
+   "sqmi": 44.0,
+   "share_of_cascadia": 0.253,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900126480,
+   "name": "Canyon Creek",
+   "km_from_putin": 5.46,
+   "sqmi": 44.03,
+   "share_of_cascadia": 0.253,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900022824,
+   "name": "Canyon Creek",
+   "km_from_putin": 5.54,
+   "sqmi": 44.46,
+   "share_of_cascadia": 0.256,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900195607,
+   "name": "Canyon Creek",
+   "km_from_putin": 5.62,
+   "sqmi": 44.52,
+   "share_of_cascadia": 0.256,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900057376,
+   "name": "Canyon Creek",
+   "km_from_putin": 5.71,
+   "sqmi": 44.53,
+   "share_of_cascadia": 0.256,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900195608,
+   "name": "Canyon Creek",
+   "km_from_putin": 5.72,
+   "sqmi": 44.54,
+   "share_of_cascadia": 0.256,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900126478,
+   "name": "Canyon Creek",
+   "km_from_putin": 5.95,
+   "sqmi": 44.8,
+   "share_of_cascadia": 0.257,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900022825,
+   "name": "Canyon Creek",
+   "km_from_putin": 6.01,
+   "sqmi": 45.57,
+   "share_of_cascadia": 0.262,
+   "tributaries_in": [
+    {
+     "name": "Flimflam Creek",
+     "sqmi": 0.77
+    }
+   ]
+  },
+  {
+   "nhdplusid": 55000900126479,
+   "name": "Canyon Creek",
+   "km_from_putin": 6.25,
+   "sqmi": 45.67,
+   "share_of_cascadia": 0.262,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900230100,
+   "name": "Canyon Creek",
+   "km_from_putin": 6.45,
+   "sqmi": 47.04,
+   "share_of_cascadia": 0.27,
+   "tributaries_in": [
+    {
+     "name": "(unnamed)",
+     "sqmi": 1.36
+    }
+   ]
+  },
+  {
+   "nhdplusid": 55000900161271,
+   "name": "Canyon Creek",
+   "km_from_putin": 6.49,
+   "sqmi": 47.05,
+   "share_of_cascadia": 0.27,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900161270,
+   "name": "Canyon Creek",
+   "km_from_putin": 6.64,
+   "sqmi": 47.08,
+   "share_of_cascadia": 0.271,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900264830,
+   "name": "Canyon Creek",
+   "km_from_putin": 6.69,
+   "sqmi": 47.1,
+   "share_of_cascadia": 0.271,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900092175,
+   "name": "Canyon Creek",
+   "km_from_putin": 6.85,
+   "sqmi": 47.13,
+   "share_of_cascadia": 0.271,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900092173,
+   "name": "Canyon Creek",
+   "km_from_putin": 6.92,
+   "sqmi": 47.29,
+   "share_of_cascadia": 0.272,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900195605,
+   "name": "Canyon Creek",
+   "km_from_putin": 7.11,
+   "sqmi": 47.34,
+   "share_of_cascadia": 0.272,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900126475,
+   "name": "Canyon Creek",
+   "km_from_putin": 7.24,
+   "sqmi": 47.55,
+   "share_of_cascadia": 0.273,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900125899,
+   "name": "Canyon Creek",
+   "km_from_putin": 7.37,
+   "sqmi": 47.64,
+   "share_of_cascadia": 0.274,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900056764,
+   "name": "Canyon Creek",
+   "km_from_putin": 7.43,
+   "sqmi": 47.66,
+   "share_of_cascadia": 0.274,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900056763,
+   "name": "Canyon Creek",
+   "km_from_putin": 7.58,
+   "sqmi": 47.72,
+   "share_of_cascadia": 0.274,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900056761,
+   "name": "Canyon Creek",
+   "km_from_putin": 7.61,
+   "sqmi": 47.78,
+   "share_of_cascadia": 0.275,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900091569,
+   "name": "Canyon Creek",
+   "km_from_putin": 7.82,
+   "sqmi": 47.87,
+   "share_of_cascadia": 0.275,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900160660,
+   "name": "Canyon Creek",
+   "km_from_putin": 7.85,
+   "sqmi": 47.88,
+   "share_of_cascadia": 0.275,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900091568,
+   "name": "Canyon Creek",
+   "km_from_putin": 7.88,
+   "sqmi": 48.03,
+   "share_of_cascadia": 0.276,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900264237,
+   "name": "Canyon Creek",
+   "km_from_putin": 7.99,
+   "sqmi": 48.05,
+   "share_of_cascadia": 0.276,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900229495,
+   "name": "Canyon Creek",
+   "km_from_putin": 8.02,
+   "sqmi": 48.07,
+   "share_of_cascadia": 0.276,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900056758,
+   "name": "Canyon Creek",
+   "km_from_putin": 8.13,
+   "sqmi": 48.09,
+   "share_of_cascadia": 0.276,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900194989,
+   "name": "Canyon Creek",
+   "km_from_putin": 8.2,
+   "sqmi": 48.12,
+   "share_of_cascadia": 0.277,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900125897,
+   "name": "Canyon Creek",
+   "km_from_putin": 8.28,
+   "sqmi": 48.22,
+   "share_of_cascadia": 0.277,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900056755,
+   "name": "Canyon Creek",
+   "km_from_putin": 8.46,
+   "sqmi": 48.26,
+   "share_of_cascadia": 0.277,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900194985,
+   "name": "Canyon Creek",
+   "km_from_putin": 8.55,
+   "sqmi": 48.29,
+   "share_of_cascadia": 0.278,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900056754,
+   "name": "Canyon Creek",
+   "km_from_putin": 8.62,
+   "sqmi": 48.33,
+   "share_of_cascadia": 0.278,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900229493,
+   "name": "Canyon Creek",
+   "km_from_putin": 8.75,
+   "sqmi": 48.42,
+   "share_of_cascadia": 0.278,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900264233,
+   "name": "Canyon Creek",
+   "km_from_putin": 8.86,
+   "sqmi": 48.43,
+   "share_of_cascadia": 0.278,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900125893,
+   "name": "Canyon Creek",
+   "km_from_putin": 8.92,
+   "sqmi": 50.79,
+   "share_of_cascadia": 0.292,
+   "tributaries_in": [
+    {
+     "name": "Queen Creek",
+     "sqmi": 2.36
+    }
+   ]
+  },
+  {
+   "nhdplusid": 55000900160652,
+   "name": "Canyon Creek",
+   "km_from_putin": 8.95,
+   "sqmi": 50.8,
+   "share_of_cascadia": 0.292,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900229490,
+   "name": "Canyon Creek",
+   "km_from_putin": 9.0,
+   "sqmi": 50.81,
+   "share_of_cascadia": 0.292,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900160650,
+   "name": "Canyon Creek",
+   "km_from_putin": 9.11,
+   "sqmi": 50.84,
+   "share_of_cascadia": 0.292,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900160663,
+   "name": "Canyon Creek",
+   "km_from_putin": 9.17,
+   "sqmi": 50.88,
+   "share_of_cascadia": 0.292,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900160005,
+   "name": "Canyon Creek",
+   "km_from_putin": 9.26,
+   "sqmi": 51.0,
+   "share_of_cascadia": 0.293,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900090941,
+   "name": "Canyon Creek",
+   "km_from_putin": 9.35,
+   "sqmi": 51.01,
+   "share_of_cascadia": 0.293,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900056139,
+   "name": "Canyon Creek",
+   "km_from_putin": 9.41,
+   "sqmi": 51.08,
+   "share_of_cascadia": 0.294,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900159999,
+   "name": "Canyon Creek",
+   "km_from_putin": 9.56,
+   "sqmi": 51.32,
+   "share_of_cascadia": 0.295,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900090936,
+   "name": "Canyon Creek",
+   "km_from_putin": 9.6,
+   "sqmi": 51.35,
+   "share_of_cascadia": 0.295,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900125264,
+   "name": "Canyon Creek",
+   "km_from_putin": 9.81,
+   "sqmi": 51.38,
+   "share_of_cascadia": 0.295,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900194321,
+   "name": "Canyon Creek",
+   "km_from_putin": 9.88,
+   "sqmi": 51.65,
+   "share_of_cascadia": 0.297,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900125260,
+   "name": "Canyon Creek",
+   "km_from_putin": 9.9,
+   "sqmi": 51.67,
+   "share_of_cascadia": 0.297,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900159991,
+   "name": "Canyon Creek",
+   "km_from_putin": 9.93,
+   "sqmi": 51.82,
+   "share_of_cascadia": 0.298,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900125259,
+   "name": "Canyon Creek",
+   "km_from_putin": 10.0,
+   "sqmi": 51.83,
+   "share_of_cascadia": 0.298,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900125256,
+   "name": "Canyon Creek",
+   "km_from_putin": 10.07,
+   "sqmi": 51.84,
+   "share_of_cascadia": 0.298,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900263557,
+   "name": "Canyon Creek",
+   "km_from_putin": 10.15,
+   "sqmi": 51.85,
+   "share_of_cascadia": 0.298,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900263556,
+   "name": "Canyon Creek",
+   "km_from_putin": 10.24,
+   "sqmi": 53.2,
+   "share_of_cascadia": 0.306,
+   "tributaries_in": [
+    {
+     "name": "(unnamed)",
+     "sqmi": 1.35
+    }
+   ]
+  },
+  {
+   "nhdplusid": 55000900194320,
+   "name": "Canyon Creek",
+   "km_from_putin": 10.34,
+   "sqmi": 53.21,
+   "share_of_cascadia": 0.306,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900228858,
+   "name": "Canyon Creek",
+   "km_from_putin": 10.37,
+   "sqmi": 53.23,
+   "share_of_cascadia": 0.306,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900125255,
+   "name": "Canyon Creek",
+   "km_from_putin": 10.42,
+   "sqmi": 53.25,
+   "share_of_cascadia": 0.306,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900228857,
+   "name": "Canyon Creek",
+   "km_from_putin": 10.5,
+   "sqmi": 53.26,
+   "share_of_cascadia": 0.306,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900125254,
+   "name": "Canyon Creek",
+   "km_from_putin": 10.51,
+   "sqmi": 53.31,
+   "share_of_cascadia": 0.306,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900194315,
+   "name": "Canyon Creek",
+   "km_from_putin": 10.56,
+   "sqmi": 53.37,
+   "share_of_cascadia": 0.307,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900056134,
+   "name": "Canyon Creek",
+   "km_from_putin": 10.65,
+   "sqmi": 53.39,
+   "share_of_cascadia": 0.307,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900021549,
+   "name": "Canyon Creek",
+   "km_from_putin": 10.71,
+   "sqmi": 53.4,
+   "share_of_cascadia": 0.307,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900159986,
+   "name": "Canyon Creek",
+   "km_from_putin": 10.82,
+   "sqmi": 53.42,
+   "share_of_cascadia": 0.307,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900090927,
+   "name": "Canyon Creek",
+   "km_from_putin": 10.96,
+   "sqmi": 53.44,
+   "share_of_cascadia": 0.307,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900263553,
+   "name": "Canyon Creek",
+   "km_from_putin": 11.07,
+   "sqmi": 53.5,
+   "share_of_cascadia": 0.307,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900056131,
+   "name": "Canyon Creek",
+   "km_from_putin": 11.23,
+   "sqmi": 53.55,
+   "share_of_cascadia": 0.308,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900055521,
+   "name": "Canyon Creek",
+   "km_from_putin": 11.95,
+   "sqmi": 53.73,
+   "share_of_cascadia": 0.309,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900228232,
+   "name": "Canyon Creek",
+   "km_from_putin": 12.32,
+   "sqmi": 53.97,
+   "share_of_cascadia": 0.31,
+   "tributaries_in": []
+  },
+  {
+   "nhdplusid": 55000900124585,
+   "name": "Canyon Creek",
+   "km_from_putin": 12.38,
+   "sqmi": 53.97,
+   "share_of_cascadia": 0.31,
+   "tributaries_in": []
+  }
+ ],
+ "meta": [
+  {
+   "label": "canyon_profile.py",
+   "value": "\"\"\"Drainage area along Canyon Creek, 7 Mile Bridge (put-in) to the South Santiam (take-out), from NHDPlus HR.\n\nusage: /opt/homebrew/bin/python3 -I scripts/canyon_profile.py <NHDPLUS_H_1709_HU4_GDB.gdb> data/basins.json data/canyon_profile.json\nWalks down DnHydroSeq from the put-in flowline to the mouth flowline (both from basins.json), printing\nriver km from the put-in, TotDASqKm in sq mi, the share of Cascadia's drainage area (USGS 174 sq mi),\nand the named tributaries that join at each step with their own drainage areas.\"\"\"\nimport json, sys\nfrom collections import defaultdict\nfrom osgeo import gdal, ogr\n\ngdal.UseExceptions()\nGDB, BASINS, OUT = sys.argv[1:4]\nds = ogr.Open(GDB)\nSQKM_PER_SQMI = 2.58998811\nCASCADIA_SQMI = 174.0\n\nb = {r[\"key\"]: r for r in json.load(open(BASINS))[\"rows\"]}\nput, mouth = b[\"canyon_putin\"][\"nhdplusid\"], b[\"canyon_mouth\"][\"nhdplusid\"]\n\nvaa = {}\nfor f in ds.GetLayerByName(\"NHDPlusFlowlineVAA\"):\n    vaa[f[\"NHDPlusID\"]] = dict(hs=f[\"HydroSeq\"], dn=f[\"DnHydroSeq\"], tot=f[\"TotDASqKm\"], km=f[\"FromMeas\"],\n                               len=None, lp=f[\"LevelPathI\"])\nhs2id = {v[\"hs\"]: k for k, v in vaa.items()}\nups = defaultdict(list)\nfor k, v in vaa.items():\n    if v[\"dn\"]:\n        ups[v[\"dn\"]].append(k)\nnames, lengths = {}, {}\nfl = ds.GetLayerByName(\"NHDFlowline\")\nfor f in fl:\n    names[f[\"NHDPlusID\"]] = f[\"GNIS_Name\"]\n    lengths[f[\"NHDPlusID\"]] = f[\"LengthKM\"]\n\npath, cur = [], put\nwhile True:\n    path.append(cur)\n    if cur == mouth:\n        break\n    nxt = hs2id.get(vaa[cur][\"dn\"])\n    if nxt is None or len(path) > 2000:\n        raise SystemExit(\"did not reach the mouth\")\n    cur = nxt\n\nrows, km = [], 0.0\nprev_tot = None\nfor nid in path:\n    tot = vaa[nid][\"tot\"] / SQKM_PER_SQMI\n    tribs = []\n    for u in ups[vaa[nid][\"hs\"]]:\n        if u in path:\n            continue\n        t = vaa[u][\"tot\"] / SQKM_PER_SQMI\n        if t >= 0.5:\n            tribs.append({\"name\": names.get(u) or \"(unnamed)\", \"sqmi\": round(t, 2)})\n    km += lengths.get(nid) or 0.0\n    rows.append({\"nhdplusid\": int(nid), \"name\": names.get(nid), \"km_from_putin\": round(km, 2),\n                 \"sqmi\": round(tot, 2), \"share_of_cascadia\": round(tot / CASCADIA_SQMI, 3), \"tributaries_in\": tribs})\n    if tribs or prev_tot is None or nid == mouth:\n        print(f\"{km:6.2f} km  {tot:6.2f} sq mi  share {tot / CASCADIA_SQMI:.3f}  {names.get(nid)}  {tribs}\")\n    prev_tot = tot\n\nmeta = [{\"label\": \"canyon_profile.py\", \"value\": open(__file__).read(), \"type\": \"code\", \"lang\": \"python\"}]\njson.dump({\"rows\": rows, \"meta\": meta}, open(OUT, \"w\"), indent=1)\nprint(\"path flowlines\", len(path), \"length km\", round(km, 2), \"mi\", round(km / 1.609344, 2))\n",
+   "type": "code",
+   "lang": "python"
+  }
+ ]
+}

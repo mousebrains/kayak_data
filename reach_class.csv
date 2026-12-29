@@ -87,7 +87,7 @@ id,reach_id,name,low,low_data_type,high,high_data_type
 86,124,II-IV+,950.0,flow,25000.0,flow
 87,125,IV(V),3000.0,flow,14000.0,flow
 88,126,III-IV,2000.0,flow,23000.0,flow
-89,127,II-V,700.0,flow,2500.0,flow
+89,127,II-V,70.0,flow,400.0,flow
 90,128,III-IV,700.0,flow,10000.0,flow
 91,129,IV,600.0,flow,3000.0,flow
 92,132,II-IV,3000.0,flow,30000.0,flow
@@ -100,16 +100,16 @@ id,reach_id,name,low,low_data_type,high,high_data_type
 99,141,III-IV,7000.0,flow,80000.0,flow
 100,143,II,8000.0,flow,80000.0,flow
 101,144,IV-V,1000.0,flow,6000.0,flow
-102,145,IV-V,450.0,flow,2500.0,flow
+102,145,IV-V,150.0,flow,650.0,flow
 103,147,III-IV(V),500.0,flow,3000.0,flow
 104,148,V,400.0,flow,3000.0,flow
 105,150,III,600.0,flow,8000.0,flow
 106,154,IV-V,500.0,flow,8000.0,flow
 107,155,II-V+,,,,
 108,156,III-IV,250.0,flow,1000.0,flow
-109,157,IV-V,100.0,flow,1000.0,flow
+109,157,IV-V,165.0,flow,1000.0,flow
 110,158,III-IV,200.0,flow,1000.0,flow
-111,159,IV-V,800.0,flow,1500.0,flow
+111,159,IV-V,200.0,flow,650.0,flow
 112,160,III,600.0,flow,7000.0,flow
 113,161,IV+,300.0,flow,1500.0,flow
 114,163,II-III(IV),1000.0,flow,10000.0,flow
@@ -124,7 +124,7 @@ id,reach_id,name,low,low_data_type,high,high_data_type
 123,176,III-IV,500.0,flow,4000.0,flow
 124,177,III-V(V+),250.0,flow,500.0,flow
 125,178,III-IV,1000.0,flow,10000.0,flow
-126,179,V,1200.0,flow,3600.0,flow
+126,179,V,350.0,flow,500.0,flow
 127,180,III-IV(V),750.0,flow,10000.0,flow
 128,181,III-IV,750.0,flow,3000.0,flow
 129,182,II,1000.0,flow,3000.0,flow
@@ -292,7 +292,7 @@ id,reach_id,name,low,low_data_type,high,high_data_type
 291,169,III-IV,1500.0,flow,5000.0,flow
 292,213,II+(III),2000.0,flow,5000.0,flow
 293,251,V+,,,,
-294,7,III,200.0,flow,4000.0,flow
+294,7,III,250.0,flow,4700.0,flow
 295,240,IV,1500.0,flow,4000.0,flow
 296,167,II-III,700.0,flow,2000.0,flow
 297,162,III-IV,400.0,flow,6000.0,flow
@@ -442,3 +442,5 @@ id,reach_id,name,low,low_data_type,high,high_data_type
 441,431,III-IV,400.0,flow,5000.0,flow
 442,432,IV,400.0,flow,500.0,flow
 443,382,V,1000.0,flow,1500.0,flow
+444,433,II-II+,400.0,flow,1200.0,flow
+445,434,I+,1000.0,flow,4000.0,flow

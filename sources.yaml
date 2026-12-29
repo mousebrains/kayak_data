@@ -578,6 +578,30 @@ fetch_urls:
   url: https://api.water.noaa.gov/nwps/v1/gauges/MRGO3/stageflow/observed
   parser: nwps
   enabled: true
+- id: 163
+  url: https://api.water.noaa.gov/nwps/v1/gauges/PUWO3/stageflow/observed
+  parser: nwps
+  enabled: true
+- id: 164
+  url: https://api.water.noaa.gov/nwps/v1/gauges/AURO3/stageflow/observed
+  parser: nwps
+  enabled: true
+- id: 165
+  url: https://idastream.idahopower.com/Export/BulkExport?DateRange=Days7&TimeZone=0&Interval=PointsAsRecorded&ExportFormat=csv&Datasets%5B0%5D.DatasetName=Flow%20HR.15%4013167505&Datasets%5B0%5D.Calculation=Instantaneous&Datasets%5B0%5D.UnitId=
+  parser: aquarius
+  enabled: true
+- id: 166
+  url: https://idastream.idahopower.com/Export/BulkExport?DateRange=Days7&TimeZone=0&Interval=PointsAsRecorded&ExportFormat=csv&Datasets%5B0%5D.DatasetName=Flow%20HR.15%4013162500&Datasets%5B0%5D.Calculation=Instantaneous&Datasets%5B0%5D.UnitId=
+  parser: aquarius
+  enabled: true
+- id: 167
+  url: https://api.water.noaa.gov/nwps/v1/gauges/EFBI1/stageflow/observed
+  parser: nwps
+  enabled: true
+- id: 168
+  url: https://api.water.noaa.gov/nwps/v1/gauges/EFJI1/stageflow/observed
+  parser: nwps
+  enabled: true
 sources:
 - id: 1
   name: BCLO3
@@ -2255,3 +2279,59 @@ sources:
   name: '14165500'
   agency: USGS
   gauge_id: 262
+- id: 402
+  name: Canyon_Cascadia_calc
+  agency: Calculation
+  gauge_id: 263
+  calc_expression_id: 28
+- id: 403
+  name: BullRun_LittleSandy_calc
+  agency: Calculation
+  gauge_id: 264
+  calc_expression_id: 29
+- id: 404
+  name: '12117600'
+  agency: USGS
+  gauge_id: 265
+- id: 405
+  name: PUWO3
+  agency: NWS
+  gauge_id: 266
+  fetch_url_id: 163
+- id: 406
+  name: AURO3
+  agency: NWS
+  gauge_id: 267
+  fetch_url_id: 164
+- id: 407
+  name: '14201340'
+  agency: USGS
+  gauge_id: 266
+- id: 408
+  name: '14202000'
+  agency: USGS
+  gauge_id: 267
+- id: 409
+  name: '13167505'
+  agency: Idaho Power
+  gauge_id: 268
+  fetch_url_id: 165
+- id: 410
+  name: '13162500'
+  agency: Idaho Power
+  gauge_id: 269
+  fetch_url_id: 166
+- id: 411
+  name: '13163300'
+  agency: USGS
+  gauge_id: 270
+- id: 412
+  name: EFBI1
+  agency: NWS
+  gauge_id: 268
+  fetch_url_id: 167
+- id: 413
+  name: EFJI1
+  agency: NWS
+  gauge_id: 269
+  fetch_url_id: 168

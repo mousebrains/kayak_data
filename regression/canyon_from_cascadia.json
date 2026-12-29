@@ -1,0 +1,22 @@
+{
+  "slug": "canyon_from_cascadia",
+  "type": "drainage_area_surrogate",
+  "target": "Canyon Creek below Black Creek (ungauged)",
+  "source": "14185000",
+  "coefs": [
+    {
+      "name": "factor",
+      "value": 0.25
+    }
+  ],
+  "basis": {
+    "da_ratio_at_site": 0.25,
+    "da_ratio_run_length_weighted": 0.2597,
+    "da_ratio_at_mouth": 0.31,
+    "wiley_observed_ratio_median": 0.2495,
+    "wiley_observed_ratio_mad": 0.0418,
+    "wiley_n_days": 1938,
+    "upper_soda_observed_over_area": 1.011
+  },
+  "note": "Canyon Creek (DA 43.5 at the calc site below Black Cr) ~= 0.25 * S Santiam below Cascadia (DA 174). No Canyon Creek flow record; drainage-area surrogate corroborated by Wiley Creek (DA 51.8) observing 0.25 * Cascadia at Cascadia 1,400-2,000 cfs. See canyon_from_cascadia.md"
+}

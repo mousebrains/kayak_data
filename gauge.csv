@@ -35,7 +35,7 @@ id,name,bank_full,flood_stage,location,latitude,longitude,station_id,cbtt_id,geo
 34,14209700,,,Three Lynx,45.147621,-122.153137,14209700,,,,,,14209700,,940.0,45.1,170900110403,0,Fish Creek,Fish Creek at Three Lynx,fish creek|9|009060|000045,OR
 35,Grand_Ronde_Grand_Ronde_merged,,,Perry,45.35,-118.19,,LGNO,,,LGNO3,,,,3117.2,,170601040404,0,Grande Ronde,Grande Ronde at Perry,grande ronde|9|006883|999999,OR
 36,Grande_Ronde_Troy_merge,,,Troy,45.9457,-117.451,13333000,TRYO,,,TRYO3,,13333000,14,1586.0,3275.0,170601060703,0,Grande Ronde,Grande Ronde at Troy,grande ronde|9|008414|003275,OR
-37,Hood_Tucker_merge,,,Hood River,45.6545,-121.5488,14120000,HODO,,,HODO3,,14120000,15,383.0,279.0,170701050702,0,Hood,Hood at Hood River,hood|9|009617|000279,OR
+37,Hood_Tucker_merge,,,Tucker,45.6545,-121.5488,14120000,HODO,,,HODO3,,14120000,15,383.0,279.0,170701050702,0,Hood,Hood at Tucker,hood|9|009617|000279,OR
 38,Illinois_Kerby_merge,,,Kerby,42.231779,-123.66368,14377100,KRBO,,354426,KRBO3,,14377100,16,1198.8,380.0,171003110601,0,Illinois,Illinois at Kerby,illinois|9|008801|000380,OR
 39,Imnaha_Imnaha_merge,,,Imnaha,45.562378,-116.834318,13292000,IMNO,,,IMNO3,,13292000,,1941.14,622.0,170601020501,0,Imnaha,Imnaha at Imnaha,imnaha|9|008059|000622,OR
 40,14048000,,,Mcdonald Ferry,45.587628,-120.409492,14048000,,,,,,14048000,,392.27,7580.0,170702041401,0,John Day,John Day at Mcdonald Ferry,john day|9|009608|007580,OR
@@ -259,3 +259,11 @@ id,name,bank_full,flood_stage,location,latitude,longitude,station_id,cbtt_id,geo
 260,SSFO3,,,Foster,44.412347,-122.688696,14187200,,,,SSFO3,,14187200,,530.0,557.0,170900060801,0,South Santiam,South Santiam near Foster,santiam|003-south|009470|000557,OR
 261,EGLO3,,,Eagle Point,42.524847,-122.84282,14339000,,,,EGLO3,,14339000,,1271.99,1215.0,171003070703,0,Rogue,Rogue near Eagle Point,rogue|9|008728|001215,OR
 262,MRGO3,,,Coburg,44.113056,-123.046972,14165500,,,,MRGO3,,14165500,,386.08,1337.0,170900040706,0,McKenzie,McKenzie above Coburg,mckenzie|9|009614|001337,OR
+263,Canyon_Cascadia_calc,,,Below Black Creek (estimated),44.360373,-122.382902,,,,,,,,,1285.3,43.5,170900060207,0,Canyon Creek,Canyon Creek below Black Cr (calc),canyon creek|9|008715|000044,OR
+264,BullRun_LittleSandy_calc,,,Below Little Sandy confluence (sum),45.42603,-122.207816,,,,,,,,,427.8,133.5,170800010506,0,Bull Run,Bull Run below Little Sandy (calc),bull run|9|009572|000134,OR
+265,12117600,,,Below Landsburg Diversion,47.379546,-121.983448,12117600,,,,,,12117600,,490.0,134.0,171100120105,0,Cedar,Cedar below Landsburg Diversion,cedar|9|009510|000134,WA
+266,PUWO3,,,Woodburn,45.151231,-122.80426,14201340,,,,PUWO3,,14201340,,89.41,314.0,170900090204,0,Pudding,Pudding near Woodburn,pudding|9|009911|000314,OR
+267,AURO3,,,Aurora,45.233278,-122.750917,14202000,,,,AURO3,,14202000,,75.6,479.0,170900090502,0,Pudding,Pudding at Aurora,pudding|9|009924|000479,OR
+268,"E Fk Bruneau Riv nr Hot Springs, ID",,,Hot Spring,42.559297,-115.513492,13167505,,,,EFBI1,,,,3872.1,620.0,170501021208,0,East Fork Bruneau,East Fork Bruneau near Hot Spring,bruneau|0east|006128|000620,ID
+269,"E Fk Jarbidge Riv nr Three Creek, ID",,,Three Creek,42.026319,-115.362746,13162500,,,,EFJI1,,,,5158.0,84.6,170501020304,0,East Fork Jarbidge,East Fork Jarbidge near Three Creek,jarbidge|0east|004842|000085,ID
+270,"SHEEP CREEK AT RANCH BRIDGE NR GRASMERE, ID",,,Ranch Bridge,42.241389,-115.758611,13163300,,,,,,13163300,,4785.0,,170501020607,0,Sheep Creek,Sheep Creek at Ranch Bridge,sheep creek|9|005215|999999,ID
